@@ -1,0 +1,35 @@
+# Dependências (reinstaláveis com pnpm install)
+node_modules/
+
+# Arquivos compilados / build (gerados automaticamente)
+dist/
+build/
+*.tsbuildinfo
+
+# Variáveis de ambiente e segredos (NUNCA subir pro Git!)
+.env
+.env.*
+!.env.example
+
+# Certificados, chaves privadas e dumps de banco
+*.pem
+*.key
+*.pfx
+*.p12
+*.dump
+*.sql.gz
+
+# Logs
+logs/
+*.log
+pnpm-debug.log*
+
+# Relatórios de testes
+coverage/
+playwright-report/
+test-results/
+
+# Arquivos do sistema operacional e editores
+.DS_Store
+Thumbs.db
+.idea/
